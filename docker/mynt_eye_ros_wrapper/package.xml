@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>mynt_eye_ros_wrapper</name>
+  <version>0.0.1</version>
+  <description>Stand-in for the MYNT EYE S ROS wrapper GetInfo service (RFSift replication only)</description>
+  <maintainer email="noreply@example.com">replication</maintainer>
+  <license>GPLv3</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>message_generation</build_depend>
+  <depend>rospy</depend>
+  <exec_depend>message_runtime</exec_depend>
+</package>
